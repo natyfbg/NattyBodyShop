@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Virtualenvs
+backend/.venv/
+
+# Node
+client/node_modules/
+client/.vite/
+dist/
+build/
+
+# Env & secrets
+*.env
+.env
+backend/.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
